@@ -1,0 +1,64 @@
+\begingroup
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llllcccc}
+\caption{Survival prediction performance under Nonlinear PH. Entries are mean (SD) over 100 experimental repetitions. Metrics are reported as percentages.}\label{tab:synthetic_nonlinear_ph}\\
+\toprule
+\textbf{$\sigma^2$} & \textbf{Sample Size} & \textbf{Censoring Rate} & \textbf{Model} & \textbf{C-Index} & \textbf{IPCW C-Index} & \textbf{AUC} & \textbf{IBS} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{$\sigma^2$} & \textbf{Sample Size} & \textbf{Censoring Rate} & \textbf{Model} & \textbf{C-Index} & \textbf{IPCW C-Index} & \textbf{AUC} & \textbf{IBS} \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+\multirow{16}{*}{Low} & \multirow{8}{*}{Balanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 79.36 (0.86) & 77.37 (1.08) & 86.61 (1.08) & 10.36 (1.36) \\*
+ &  &  & RSF-Agg & 80.72 (0.77) & 79.38 (0.83) & 88.10 (0.97) & 9.09 (0.81) \\*
+ &  &  & FTRSF & 79.75 (0.84) & 77.86 (0.99) & 87.26 (0.96) & 10.07 (1.31) \\*
+ &  &  & FedSurF & 80.59 (0.72) & 78.55 (0.93) & 87.98 (0.88) & 10.33 (1.17) \\*
+\cmidrule(lr){3-8}
+\noalign{\unskip\nobreak\vskip\belowrulesep}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 80.74 (0.90) & 76.97 (1.63) & 86.14 (1.25) & 12.33 (1.87) \\*
+ &  &  & RSF-Agg & 82.11 (0.98) & 81.25 (0.97) & 88.59 (1.24) & 7.11 (0.97) \\*
+ &  &  & FTRSF & 81.12 (0.95) & 77.52 (1.65) & 87.07 (1.11) & 11.86 (1.84) \\*
+ &  &  & FedSurF & 82.02 (0.81) & 78.29 (1.26) & 87.66 (1.01) & 11.82 (1.72) \\*
+\cmidrule(lr){2-8}
+\noalign{\unskip\nobreak\vskip\belowrulesep}
+ & \multirow{8}{*}{Unbalanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 76.91 (1.44) & 74.78 (1.48) & 83.64 (1.85) & 12.59 (2.01) \\*
+ &  &  & RSF-Agg & 80.34 (0.85) & 79.04 (0.87) & 87.43 (1.08) & 10.17 (1.13) \\*
+ &  &  & FTRSF & 78.43 (1.17) & 76.46 (1.27) & 85.61 (1.95) & 11.88 (1.89) \\*
+ &  &  & FedSurF & 80.30 (0.76) & 78.10 (0.96) & 87.37 (0.90) & 11.47 (1.54) \\*
+\cmidrule(lr){3-8}
+\noalign{\unskip\nobreak\vskip\belowrulesep}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 78.48 (1.44) & 74.88 (2.13) & 83.22 (2.28) & 14.72 (3.30) \\*
+ &  &  & RSF-Agg & 81.90 (0.87) & 81.21 (0.88) & 87.97 (1.12) & 8.00 (1.24) \\*
+ &  &  & FTRSF & 80.11 (1.05) & 76.68 (1.97) & 85.57 (1.67) & 13.80 (3.15) \\*
+ &  &  & FedSurF & 81.94 (0.87) & 78.53 (1.75) & 87.31 (0.96) & 12.80 (2.58) \\
+\midrule
+\multirow{16}{*}{High} & \multirow{8}{*}{Balanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 79.36 (0.86) & 77.31 (1.12) & 86.65 (1.10) & 9.16 (1.87) \\*
+ &  &  & RSF-Agg & 72.15 (1.99) & 71.43 (1.93) & 79.92 (2.23) & 11.42 (1.59) \\*
+ &  &  & FTRSF & 79.46 (0.90) & 77.37 (1.16) & 86.77 (1.16) & 9.12 (1.88) \\*
+ &  &  & FedSurF & 73.41 (3.23) & 71.06 (3.19) & 80.25 (3.50) & 13.34 (2.12) \\*
+\cmidrule(lr){3-8}
+\noalign{\unskip\nobreak\vskip\belowrulesep}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 80.74 (0.90) & 76.89 (1.71) & 86.11 (1.29) & 12.14 (2.02) \\*
+ &  &  & RSF-Agg & 73.34 (2.13) & 72.76 (2.11) & 79.81 (2.64) & 10.96 (1.33) \\*
+ &  &  & FTRSF & 80.86 (0.97) & 76.92 (1.70) & 86.38 (1.30) & 12.04 (1.96) \\*
+ &  &  & FedSurF & 73.83 (3.32) & 69.62 (3.21) & 80.51 (3.69) & 16.60 (2.26) \\*
+\cmidrule(lr){2-8}
+\noalign{\unskip\nobreak\vskip\belowrulesep}
+ & \multirow{8}{*}{Unbalanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 76.91 (1.44) & 74.75 (1.48) & 83.64 (1.84) & 11.94 (2.53) \\*
+ &  &  & RSF-Agg & 68.35 (2.50) & 67.77 (2.45) & 74.44 (2.99) & 14.78 (2.15) \\*
+ &  &  & FTRSF & 77.60 (1.39) & 75.34 (1.59) & 84.07 (2.17) & 11.86 (2.60) \\*
+ &  &  & FedSurF & 65.78 (2.73) & 63.98 (2.64) & 73.59 (3.34) & 17.14 (2.68) \\*
+\cmidrule(lr){3-8}
+\noalign{\unskip\nobreak\vskip\belowrulesep}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 78.48 (1.43) & 74.84 (2.12) & 83.21 (2.17) & 14.61 (3.32) \\*
+ &  &  & RSF-Agg & 69.69 (2.53) & 69.29 (2.51) & 74.75 (3.13) & 13.15 (1.62) \\*
+ &  &  & FTRSF & 79.25 (1.41) & 75.38 (2.33) & 83.87 (2.08) & 14.36 (3.28) \\*
+ &  &  & FedSurF & 67.40 (2.94) & 64.30 (3.01) & 73.50 (3.43) & 19.73 (3.22) \\
+\end{longtable}
+\endgroup

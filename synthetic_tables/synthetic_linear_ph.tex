@@ -1,0 +1,55 @@
+\begingroup
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llllcccc}
+\caption{Survival prediction performance under Linear PH. Entries are mean (SD) over 100 experimental repetitions. Metrics are reported as percentages.}\label{tab:synthetic_linear_ph}\\
+\toprule
+\textbf{$\sigma^2$} & \textbf{Sample Size} & \textbf{Censoring Rate} & \textbf{Model} & \textbf{C-Index} & \textbf{IPCW C-Index} & \textbf{AUC} & \textbf{IBS} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{$\sigma^2$} & \textbf{Sample Size} & \textbf{Censoring Rate} & \textbf{Model} & \textbf{C-Index} & \textbf{IPCW C-Index} & \textbf{AUC} & \textbf{IBS} \\
+\midrule
+\endhead
+\multirow{16}{*}{Low} & \multirow{8}{*}{Balanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 79.92 (0.88) & 78.10 (0.96) & 87.10 (1.23) & 10.33 (0.95) \\
+ &  &  & RSF-Agg & 80.34 (0.78) & 79.03 (0.78) & 88.18 (0.78) & 9.47 (0.74) \\
+ &  &  & FTRSF & 79.96 (0.81) & 78.24 (0.89) & 87.46 (1.10) & 10.16 (0.93) \\
+ &  &  & FedSurF & 80.46 (0.71) & 78.67 (0.75) & 88.16 (0.72) & 10.35 (0.89) \\
+\cmidrule(lr){3-8}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 80.94 (1.09) & 77.27 (1.57) & 86.55 (1.38) & 12.13 (1.68) \\
+ &  &  & RSF-Agg & 81.62 (0.81) & 80.77 (0.81) & 88.72 (0.83) & 7.09 (0.74) \\
+ &  &  & FTRSF & 81.17 (0.98) & 77.74 (1.41) & 87.13 (1.13) & 11.85 (1.61) \\
+ &  &  & FedSurF & 81.75 (0.75) & 78.42 (1.10) & 87.89 (0.92) & 11.72 (1.52) \\
+\cmidrule(lr){2-8}
+ & \multirow{8}{*}{Unbalanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 78.22 (1.40) & 75.99 (1.76) & 84.76 (1.93) & 12.39 (1.88) \\
+ &  &  & RSF-Agg & 80.16 (0.70) & 78.87 (0.73) & 87.85 (0.79) & 10.34 (0.98) \\
+ &  &  & FTRSF & 78.77 (1.13) & 76.81 (1.51) & 85.79 (1.88) & 11.94 (1.84) \\
+ &  &  & FedSurF & 80.30 (0.74) & 78.23 (1.14) & 87.81 (0.84) & 11.45 (1.48) \\
+\cmidrule(lr){3-8}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 79.52 (1.57) & 75.36 (2.55) & 84.30 (2.31) & 15.15 (4.30) \\
+ &  &  & RSF-Agg & 81.59 (0.78) & 80.93 (0.78) & 88.48 (0.90) & 8.07 (1.22) \\
+ &  &  & FTRSF & 80.25 (1.37) & 76.48 (2.16) & 85.61 (1.85) & 14.55 (3.71) \\
+ &  &  & FedSurF & 81.77 (0.77) & 78.34 (1.44) & 87.64 (0.94) & 13.11 (2.56) \\
+\midrule
+\multirow{16}{*}{High} & \multirow{8}{*}{Balanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 79.92 (0.88) & 78.05 (0.97) & 87.07 (1.34) & 9.10 (1.42) \\
+ &  &  & RSF-Agg & 70.24 (2.98) & 69.50 (2.86) & 79.21 (3.16) & 11.28 (1.45) \\
+ &  &  & FTRSF & 79.69 (0.88) & 77.79 (0.97) & 86.77 (1.46) & 9.17 (1.43) \\
+ &  &  & FedSurF & 73.05 (3.38) & 71.12 (3.16) & 80.29 (3.29) & 12.91 (1.72) \\
+\cmidrule(lr){3-8}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 80.94 (1.09) & 77.20 (1.58) & 86.50 (1.37) & 11.93 (1.76) \\
+ &  &  & RSF-Agg & 71.54 (3.14) & 70.95 (3.06) & 79.62 (3.43) & 10.25 (1.08) \\
+ &  &  & FTRSF & 80.89 (0.96) & 77.14 (1.50) & 86.34 (1.34) & 12.00 (1.71) \\
+ &  &  & FedSurF & 72.49 (3.12) & 69.06 (2.80) & 80.26 (3.28) & 15.95 (1.83) \\
+\cmidrule(lr){2-8}
+ & \multirow{8}{*}{Unbalanced} & \multirow{4}{*}{Homogeneous} & RSF-Tar & 78.22 (1.40) & 75.97 (1.77) & 84.71 (1.97) & 11.71 (2.30) \\
+ &  &  & RSF-Agg & 65.12 (3.30) & 64.61 (3.16) & 72.31 (3.74) & 14.42 (1.99) \\
+ &  &  & FTRSF & 78.04 (1.46) & 75.82 (1.81) & 84.72 (2.19) & 11.76 (2.30) \\
+ &  &  & FedSurF & 64.14 (3.06) & 62.90 (2.87) & 72.27 (3.38) & 16.55 (2.50) \\
+\cmidrule(lr){3-8}
+ &  & \multirow{4}{*}{Heterogeneous} & RSF-Tar & 79.52 (1.57) & 75.32 (2.56) & 84.17 (2.43) & 14.99 (4.26) \\
+ &  &  & RSF-Agg & 66.02 (3.49) & 65.67 (3.42) & 72.32 (4.07) & 12.88 (1.81) \\
+ &  &  & FTRSF & 79.34 (1.61) & 75.23 (2.54) & 83.97 (2.54) & 15.12 (4.34) \\
+ &  &  & FedSurF & 65.01 (3.09) & 62.86 (2.80) & 71.66 (3.48) & 19.76 (3.52) \\
+\bottomrule
+\end{longtable}
+\endgroup

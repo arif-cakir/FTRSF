@@ -1,0 +1,193 @@
+metric,model,comparator,ph_type,sample_size,censoring_rate,sigma_square,scenario_index,scenario_label,n_pairs,mean_diff,sd_diff,ci_lower,ci_upper
+C-Index,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.0038615384076528614,0.006293326788896024,0.0026128058380617417,0.005110270977243981
+C-Index,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.003804411829329767,0.007683114351999008,0.002279915255568159,0.005328908403091375
+C-Index,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.015168712602584754,0.012433339342378858,0.012701668333883958,0.01763575687128555
+C-Index,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.016287468261905764,0.011739628927850848,0.013958071189599429,0.0186168653342121
+C-Index,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.001013708667621931,0.006897184331702456,-0.0003548423392424789,0.0023822596744863408
+C-Index,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.00126183946075061,0.0077146476496524246,-0.0002689140033850857,0.0027925929248863056
+C-Index,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.006920857250388989,0.013223689471967271,0.004296990369212553,0.009544724131565424
+C-Index,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.007701727873182085,0.013712201746458319,0.004980929558399129,0.01042252618796504
+C-Index,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.009730502712388662,0.008250660519584148,-0.011367612758798893,-0.008093392665978432
+C-Index,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.009912905696768516,0.010019136608944433,-0.011900919766663392,-0.00792489162687364
+C-Index,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.01914946972263676,0.01186494293943798,-0.02150373181354837,-0.016795207631725147
+C-Index,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.01795198591712859,0.011313951213959185,-0.020196919295856593,-0.015707052538400584
+C-Index,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.07310738625422625,0.020949514939008648,0.06895054798743971,0.07726422452101278
+C-Index,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.0752567865891209,0.020272327449150064,0.07123431701200707,0.07927925616623473
+C-Index,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.09246667983514806,0.029274564247190903,0.08665797117241744,0.09827538849787867
+C-Index,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.09554371251933497,0.02869784291769328,0.08984943788043293,0.10123798715823701
+C-Index,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.00845763621613682,0.006989083708032236,-0.009844422053035892,-0.007070850379237747
+C-Index,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.009055681316367551,0.007852609196032614,-0.01061380934440164,-0.0074975532883334636
+C-Index,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.018738335933928745,0.011123555140065118,-0.02094549060092462,-0.01653118126693287
+C-Index,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.01832201209727272,0.010936361233635243,-0.020492023432032866,-0.016152000762512574
+C-Index,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.06049820706511617,0.031896700257983836,0.054169209730207876,0.06682720440002446
+C-Index,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.07031292733641789,0.03226612795044728,0.06391062753253533,0.07671522714030045
+C-Index,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.11817178005569116,0.031075152616643047,0.11200579559642491,0.12433776451495741
+C-Index,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.11853518108739014,0.03191677626967944,0.11220220023620935,0.12486816193857093
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.004869216608884463,0.007066262488415947,0.003467116827551978,0.006271316390216948
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.0054526317989523785,0.00949827926457948,0.003567967126258176,0.007337296471646581
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.01678806421161316,0.012900229649826208,0.014228378776659152,0.01934774964656717
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.018029143951026814,0.014704893984761578,0.015111373959556616,0.020946913942497012
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.0005626464933614494,0.007253067139593935,-0.0008765193835198383,0.002001812370242737
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.0002724431963615237,0.00946192891774836,-0.0016050087788951261,0.0021498951716181734
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.005897300529764742,0.013019397431016148,0.003313969621659658,0.008480631437869826
+C-Index IPCW,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.005332186834898117,0.01344620586058274,0.00266416787469375,0.008000205795102484
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.015231620891553914,0.010005786663180674,-0.017216986042580172,-0.013246255740527655
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.037304990232173374,0.016834120290129692,-0.040645244916514535,-0.03396473554783221
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.025868259710575936,0.013923185063111397,-0.02863092169269775,-0.023105597728454122
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.04530237740700967,0.0205059487802346,-0.04937120252466069,-0.04123355228935864
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.059342995839772074,0.02210891351674984,0.054956107741834626,0.06372988393770952
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.04159849818121529,0.025761689752481158,0.036486820030577224,0.046710176331853356
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.07567716348829638,0.030472905970373207,0.06963067782948192,0.08172364914711085
+C-Index IPCW,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.060831398997926674,0.033489786002280454,0.054186298889114366,0.06747649910673897
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.006935885783664868,0.007850361759629037,-0.008493567871558015,-0.005378203695771721
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.007690022413684786,0.010938280945896578,-0.009860414661006029,-0.005519630166363545
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.016468591868364142,0.01210252108870339,-0.0188699946183838,-0.014067189118344484
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.01847710577840293,0.015922219598334394,-0.021636419581668818,-0.015317791975137041
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.06306428438237881,0.030316023616467715,0.057048927586165525,0.06907964117859208
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.07296291408470416,0.03057047014560748,0.06689706957685372,0.07902875859255461
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.11358532092955684,0.029310945813038915,0.10776939337485841,0.11940124848425526
+C-Index IPCW,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.11076538742473924,0.03164666351733224,0.10448600280376104,0.11704477204571744
+AUC,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.006578623176822813,0.00889049621541482,0.004814555847027825,0.0083426905066178
+AUC,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.009343625733506193,0.009941814739912487,0.007370953999936869,0.011316297467075517
+AUC,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.01968898254367942,0.01651965695529541,0.016411124207298875,0.022966840880059968
+AUC,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.023476285657228736,0.017651854947582393,0.019973774675972198,0.026978796638485274
+AUC,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.0011321066670124235,0.010467097809995685,-0.0009447926237568611,0.003209005957781708
+AUC,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.00277517332561943,0.010756669571322805,0.0006408167150997956,0.004909529936139065
+AUC,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.004300184325112442,0.017346147273824532,0.0008583323787035653,0.007742036271521318
+AUC,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.006675661673325732,0.016618102270678684,0.003378269650587175,0.009973053696064289
+AUC,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.008315555604856294,0.010914890824846965,-0.010481306744709089,-0.0061498044650035
+AUC,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.015226936010117247,0.012143056026484971,-0.017636381771204364,-0.012817490249030132
+AUC,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.018213059782900037,0.020249916785698173,-0.022231082598182288,-0.014195036967617784
+AUC,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.023999330179130692,0.018599936720711713,-0.02768996115295319,-0.020308699205308194
+AUC,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.0684570587196851,0.024064418017282267,0.06368215610387686,0.07323196133549335
+AUC,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.06574735238034331,0.025751743707715314,0.06063764774076773,0.07085705701991889
+AUC,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.09624441907588498,0.03689198363641078,0.08892424914527025,0.1035645890064997
+AUC,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.09126882744559825,0.03696349316541641,0.08393446847301879,0.09860318641817771
+AUC,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.0071370025623777155,0.008694227865752009,-0.008862125993528145,-0.0054118791312272865
+AUC,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.005904761929762472,0.009446444282253063,-0.0077791414173953525,-0.004030382442129592
+AUC,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.01757425857844838,0.018418429354256926,-0.02122887455293655,-0.013919642603960208
+AUC,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.017455926075947786,0.017436193342968434,-0.020915645116037867,-0.013996207035857706
+AUC,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.06519657509499742,0.03365876391170534,0.05851794610295397,0.07187520408704086
+AUC,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.05878928122485459,0.03383018027989992,0.05207663950645738,0.06550192294325181
+AUC,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.1047942219852926,0.038313838480643334,0.09719192520622678,0.11239651876435842
+AUC,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.1037620697111302,0.03765865684711214,0.09628977518242135,0.11123436423983904
+IBS,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.002892398379758984,0.0027958966637121148,0.0023376318242785687,0.003447164935239399
+IBS,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.004712742548434184,0.0033703451607985393,0.004043992948385013,0.005381492148483356
+IBS,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.007112147601146238,0.004640975107952629,0.0061912774530732935,0.008033017749219183
+IBS,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.009219416614616244,0.006953589541838876,0.007839673590341226,0.010599159638891263
+IBS,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.00043306709094526454,0.0027951768567638408,-0.00012155663922029246,0.0009876908211108215
+IBS,FTRSF,RSF-Tar,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.0010566280508082413,0.004314233546814103,0.00020059051717264418,0.0019126655844438384
+IBS,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.0008037246239645131,0.003897597894516354,3.0356642718123127e-05,0.001577092605210903
+IBS,FTRSF,RSF-Tar,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.00246992738386752,0.005373464639900164,0.0014037154211852796,0.0035361393465497605
+IBS,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,-0.009775960288010848,0.008883710045571933,-0.011538681094482028,-0.008013239481539668
+IBS,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.04743200854652759,0.014181837536308035,-0.050245992790836046,-0.04461802430221914
+IBS,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.01709701425764214,0.012252614243044958,-0.019528198745776795,-0.014665829769507487
+IBS,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.05792784113132509,0.02689481652726865,-0.06326435621743733,-0.052591326045212855
+IBS,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.023047914994531685,0.010007754722235439,0.02106215933789162,0.02503367065117175
+IBS,FTRSF,RSF-Agg,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.010770868295463414,0.015810784193349314,-0.013908070896772338,-0.0076336656941544895
+IBS,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.029205933565665983,0.015897650268821128,0.026051494850410837,0.032360372280921125
+IBS,FTRSF,RSF-Agg,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.012110121542953938,0.027582710708911006,-0.01758312975867207,-0.006637113327235809
+IBS,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,0,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.0026606883257762203,0.003716272463528157,0.00192329924392047,0.0033980774076319705
+IBS,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,1,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,-0.00032010733000557997,0.006339399934426724,-0.0015779818112338338,0.0009377671512226739
+IBS,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",0.1,2,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,-0.004175171837013344,0.007089850391905529,-0.005581951970141287,-0.0027683917038854016
+IBS,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,3,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=0.1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,-0.009942365285285838,0.013321033775111147,-0.012585547388105363,-0.0072991831824663145
+IBS,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,4,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Homogeneous censoring (equal rates)",100,0.04224718529302706,0.007877737379055158,0.04068407128832158,0.043810299297732544
+IBS,FTRSF,FedSurf,nonlinear,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,5,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Balanced sizes (equal across sites) | Heterogeneous censoring (unequal rates)",100,0.04561847520429559,0.009956761728774124,0.043642837663858944,0.04759411274473224
+IBS,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.3, 0.3, 0.3, 0.3, 0.3]",1.0,6,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Homogeneous censoring (equal rates)",100,0.0527523655667397,0.010730444036141429,0.05062321267136699,0.05488151846211241
+IBS,FTRSF,FedSurf,nonlinear,"[50, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",1.0,7,"Nonlinear PH (nonlinear proportional hazards) | $\sigma^2=1$
+Unbalanced sizes (unequal across sites) | Heterogeneous censoring (unequal rates)",100,0.05369990350927205,0.013999431329808744,0.05092211261366322,0.056477694404880874

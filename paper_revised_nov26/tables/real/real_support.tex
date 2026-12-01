@@ -1,0 +1,44 @@
+\begingroup
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{table}[ht!]
+\centering
+\caption{Performance of RSF-Tar, RSF-Agg, FTRSF, and FedSurF on the target-site test set obtained from the SUPPORT dataset under label-skewed and uniform partitioning schemes with $K \in \{3, 6, 10\}$ sites. Entries are mean (SD) over $20$ independent runs. Metrics are reported as percentages.}
+\label{tab:support}
+\begin{tabular}{lllcccc}
+\toprule
+\textbf{Partition} & \textbf{Sites} & \textbf{Method} & \textbf{C-Index} & \textbf{IPCW C-Index} & \textbf{AUC} & \textbf{IBS} \\
+\midrule
+\multirow{12}{*}{\rotatebox{90}{\textbf{Label Skewed}}} & \multirow{4}{*}{3} & RSF-Tar & 62.54 (1.62) & 62.06 (2.15) & 63.79 (3.72) & 21.04 (2.55) \\
+ &  & RSF-Agg & 60.69 (1.64) & 60.34 (1.64) & 67.90 (2.91) & 19.71 (2.18) \\
+ &  & FTRSF & 63.37 (1.65) & 62.17 (2.31) & 65.22 (2.95) & 20.58 (2.39) \\
+ &  & FedSurF & 59.81 (1.51) & 58.80 (2.21) & 64.66 (2.71) & 22.71 (1.83) \\
+\cmidrule{2-7}
+ & \multirow{4}{*}{6} & RSF-Tar & 64.11 (12.74) & 64.17 (12.87) & 56.94 (11.73) & 2.53 (0.72) \\
+ &  & RSF-Agg & 80.37 (6.23) & 80.32 (6.20) & 94.18 (6.77) & 16.25 (1.32) \\
+ &  & FTRSF & 69.87 (13.06) & 70.03 (13.12) & 72.43 (15.13) & 2.47 (0.73) \\
+ &  & FedSurF & 72.71 (12.14) & 72.86 (12.28) & 75.77 (14.45) & 29.87 (3.02) \\
+\cmidrule{2-7}
+ & \multirow{4}{*}{10} & RSF-Tar & 56.52 (9.53) & 56.22 (9.76) & 55.83 (10.72) & 14.18 (1.95) \\
+ &  & RSF-Agg & 85.04 (6.30) & 79.21 (9.33) & 95.23 (3.29) & 16.10 (3.03) \\
+ &  & FTRSF & 65.45 (9.23) & 66.35 (8.77) & 62.18 (10.56) & 13.41 (1.77) \\
+ &  & FedSurF & 67.90 (8.10) & 67.72 (8.29) & 67.66 (8.81) & 34.97 (2.54) \\
+\midrule
+\multirow{12}{*}{\rotatebox{90}{\textbf{Uniform}}} & \multirow{4}{*}{3} & RSF-Tar & 61.65 (1.11) & 61.35 (1.15) & 67.48 (1.65) & 19.23 (1.03) \\
+ &  & RSF-Agg & 80.63 (0.52) & 79.24 (0.66) & 93.89 (0.48) & 9.43 (0.43) \\
+ &  & FTRSF & 71.04 (2.20) & 71.42 (2.33) & 78.91 (2.76) & 13.70 (1.59) \\
+ &  & FedSurF & 70.20 (3.00) & 69.49 (2.85) & 81.23 (4.22) & 15.53 (1.42) \\
+\cmidrule{2-7}
+ & \multirow{4}{*}{6} & RSF-Tar & 60.37 (1.46) & 60.44 (1.30) & 64.84 (1.72) & 19.66 (0.92) \\
+ &  & RSF-Agg & 80.14 (0.92) & 78.95 (0.95) & 93.45 (0.77) & 8.95 (0.63) \\
+ &  & FTRSF & 63.80 (1.73) & 64.19 (1.80) & 69.50 (2.22) & 17.84 (0.93) \\
+ &  & FedSurF & 63.45 (1.69) & 63.43 (1.56) & 70.47 (2.43) & 18.32 (0.94) \\
+\cmidrule{2-7}
+ & \multirow{4}{*}{10} & RSF-Tar & 59.99 (1.94) & 60.21 (2.01) & 64.52 (2.86) & 20.41 (1.82) \\
+ &  & RSF-Agg & 82.01 (1.31) & 81.14 (1.32) & 95.09 (1.02) & 8.65 (1.07) \\
+ &  & FTRSF & 62.17 (2.01) & 62.48 (2.13) & 67.32 (2.89) & 19.02 (1.64) \\
+ &  & FedSurF & 63.45 (2.04) & 63.50 (2.18) & 70.08 (2.96) & 19.19 (1.70) \\
+\bottomrule
+\end{tabular}
+\end{table}
+\endgroup
