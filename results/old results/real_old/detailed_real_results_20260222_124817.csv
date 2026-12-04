@@ -1,2 +1,0 @@
-run_number,datetime,time_spent,dataset,partition,num_sites,model,c_index,c_index_ipcw,ibs,auc
-16,2026-02-22 13:28:06,2389.1083147525787,FLCHAIN,label_skewed_split,5,FedSurf,0.7960045525338445,0.7911424243017677,0.11748833519851015,0.8103908215033988

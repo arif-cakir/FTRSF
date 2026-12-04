@@ -1,2 +1,0 @@
-run_number,sample_size,censoring_rate,sigma_square,ph_type,time spent,model,C-Index,C-Index IPCW,IBS,AUC
-1,"[200, 200, 200, 200, 200]","[0.5, 0.26, 0.32, 0.3, 0.31]",0.1,linear,6.162664000003133,RSF-Tar,0.8768582592940252,0.8419715554256986,0.06351961649850865,0.955858965793497

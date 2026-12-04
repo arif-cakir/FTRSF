@@ -1,2 +1,0 @@
-run_number,datetime,dataset,partition,num_sites,model,c_index,c_index_ipcw,ibs,auc
-1,2026-01-04 01:36:24,SUPPORT,5,uniform_split,RSF-Target,0.5884963276676033,0.5895463428055212,0.18927200360269306,0.6415107484589865

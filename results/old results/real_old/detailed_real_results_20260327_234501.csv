@@ -1,4 +1,0 @@
-run_number,datetime,time_spent,dataset,partition,num_sites,model,c_index,c_index_ipcw,ibs,auc
-1,2026-03-27 23:45:08,6.649261951446533,GBSG,label_skewed_split,12,RSF-Target,1.0,1.0,0.10798888951799998,1.0
-1,2026-03-27 23:47:48,159.7987961769104,GBSG,label_skewed_split,12,FTRSF,1.0,1.0,0.14927222287011113,0.5
-1,2026-03-27 23:49:57,128.7090780735016,GBSG,label_skewed_split,12,FedSurf,1.0,1.0,0.15973414844778017,1.0

@@ -1,2 +1,0 @@
-run_number,datetime,dataset,partition,num_sites,model,c_index,c_index_ipcw,ibs,auc
-19,2026-02-02 18:00:22,SUPPORT,20,label_skewed_split,FedPRF,0.5,0.5,0.10097977144516103,0.5
