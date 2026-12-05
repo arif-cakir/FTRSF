@@ -1,12 +1,11 @@
-"""Run federated survival experiments using the project's existing helpers.
+"""
+Run federated survival experiments using the project's existing helpers.
 
-Usage (place this file beside the existing project modules):
-    python main_refactored.py synth
-    python main_refactored.py real
-    python main_refactored.py pseudo
-
-The explicit project imports below assume the module locations indicated by
-those names; adjust them if the functions are defined elsewhere in the project.
+Usage:
+    python main.py synth
+    python main.py real
+    python main.py pseudo
+    python main.py risk
 """
 
 from __future__ import annotations
@@ -61,7 +60,7 @@ class Config:
     sigma_square_list: tuple[float, ...] = (0.1, 1.0)
     ph_type_list: tuple[str, ...] = ("linear", "nonlinear", "non-ph")
 
-    # pseudo-feature horizon sensitivity analysis setting. 4 different terminal time selection
+    # pseudo-feature horizon sensitivity analysis setting.
     
     pseudo_repeats: int = 100
     pseudo_n_jobs: int = -4
@@ -78,16 +77,16 @@ class Config:
     )
     pseudo_p: tuple[int, ...] = (10, 10, 10, 10, 10)
     pseudo_censoring_rate_list: tuple[tuple[float, ...], ...] = (
-        (0.3, 0.3, 0.3, 0.3, 0.3),
+        (0.5, 0.26, 0.32, 0.3, 0.31),
     )
     pseudo_sigma_square_list: tuple[float, ...] = (1.0,)
     pseudo_ph_type_list: tuple[str, ...] = (
-        #"linear",
+        "linear",
         "non-ph",)
     pseudo_sensitivity_analysis_type: tuple[str, ...] = (None, "single_horizon_1","single_horizon_2", "two_horizons")
 
   
-    # negative transfer risk sensitivity analysis setting. 4 different terminal time selection
+    # negative transfer risk sensitivity analysis setting.
     
     transfer_risk_repeats: int = 100
     transfer_risk_n_jobs: int = -4

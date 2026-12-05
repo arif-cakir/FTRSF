@@ -385,6 +385,7 @@ def plot_runtime_results(
         for y in separators:
             ax.axhline(y, linewidth=1, color="0.72", zorder=2)
         ax.set_title(title)
+        ax.set_title(title.replace(" ", "\n", 1), fontsize=11, fontweight="bold")
         ax.set_xlabel(f"Elapsed time ({unit})")
         ax.grid(axis="x", alpha=0.25, zorder=0)
         ax.set_axisbelow(True)
@@ -432,7 +433,7 @@ def plot_forest_results_by_input(
     save_dir="figures",
     file_format="png",
     show=True,
-    dpi=300,
+    dpi=600,
 ):
     """Draw one paired-difference forest figure per observed input group.
 
@@ -922,19 +923,15 @@ def plot_forest_results_by_input(
             summary.loc[summary["figure_index"].eq(group_index) & summary["scenario_index"].eq(scenario_index), "scenario_label"] = label
 
         left_headings = ["Scenario" if c == "_all" else heading(c) for c in display_cols]
-        widths = [
-            max(text_width(h, 10), 
-                max(len(v.splitlines()) * 9 / 72 for v in labels[c]) + 0.25,) + 0.2
-            for c, h in zip(display_cols, left_headings)
-            ]
+        widths = [0.35 if c == "sigma_square" else 0.75 for c in display_cols]
         line_count = max(len(v.splitlines()) for values in labels.values() for v in values)
         row_height = max(0.7, 0.3 * n_comparators + 0.2)
-        panel_width = max(3.0, max(text_width(titles[m], 11) for m in metric_names) + 0.6)
-        figure_width = sum(widths) + panel_width * len(metric_names)
-        legend_entry_width = max(text_width(name, 9) for name in comparison_names) + 0.6
+        panel_width = max(3.0, max(text_width(titles[m], 15) for m in metric_names) + 0.6)
+        figure_width = 16
+        legend_entry_width = max(text_width(name, 13) for name in comparison_names) + 0.6
         legend_columns = max(1, min(n_comparators, int(figure_width / legend_entry_width)))
         legend_rows = math.ceil(n_comparators / legend_columns)
-        figure_height = 2 + row_height * n_rows + 0.35 * legend_rows
+        figure_height = 12.5
         fig = plt.figure(figsize=(figure_width, figure_height), layout="constrained")
         grid = fig.add_gridspec(1, len(display_cols) + len(metric_names), width_ratios=[*widths, *([panel_width] * len(metric_names))])
         all_axes = []
@@ -952,13 +949,17 @@ def plot_forest_results_by_input(
             boundaries_by_col.append(boundaries)
             ax.set_xlim(0, 1)
             ax.set_ylim(n_rows - 0.55, -0.55)
-            ax.set_title(title, fontsize=10, fontweight="bold")
+            ax.set_title(
+                {"sample_size": "Sample\nsize", "censoring_rate": "Censoring\nrate"}.get(col, title),
+                fontsize=11,
+                fontweight="bold",
+            )
             ax.set_xticks([])
             ax.tick_params(axis="y", left=False, labelleft=False)
             for spine in ax.spines.values():
                 spine.set_visible(False)
             for start, end in zip(boundaries[:-1], boundaries[1:]):
-                ax.text(0.5, (start + end - 1) / 2, labels[col][start], ha="center", va="center", fontsize=9)
+                ax.text(0.5, (start + end - 1) / 2, labels[col][start], ha="center", va="center", fontsize=12, rotation=90)
                 if end < n_rows:
                     ax.axhline(end - 0.5, color="0.8", linewidth=0.6)
 
@@ -973,12 +974,12 @@ def plot_forest_results_by_input(
                     lower = values.loc[has_ci, "ci_lower"].to_numpy(dtype=float)
                     upper = values.loc[has_ci, "ci_upper"].to_numpy(dtype=float)
                     ax.errorbar(mean[has_ci], y[has_ci], xerr=[mean[has_ci] - lower, upper - mean[has_ci]],
-                                fmt="o", color=colors[index], markersize=3.5, elinewidth=1.1, capsize=2, zorder=3)
+                                fmt="o", color=colors[index], markersize=7, elinewidth=2, capsize=4, capthick=1.5, alpha=1.0,zorder=3)
                 if (~has_ci).any():
                     ax.plot(mean[~has_ci], y[~has_ci], "o", color=colors[index], markerfacecolor="white", markersize=4, zorder=3)
             for scenario_index, values in subset.groupby("scenario_index", sort=False):
                 if not values["n_pairs"].gt(0).any():
-                    ax.text(0.5, scenario_index, "No paired runs", transform=ax.get_yaxis_transform(), ha="center", fontsize=8, color="0.5")
+                    ax.text(0.5, scenario_index, "No paired runs", transform=ax.get_yaxis_transform(), ha="center", fontsize=13, color="0.5")
             bounds = subset[["mean_diff", "ci_lower", "ci_upper"]].to_numpy(dtype=float)
             finite = np.abs(bounds[np.isfinite(bounds)])
             extent = finite.max() if finite.size else 0
@@ -986,18 +987,18 @@ def plot_forest_results_by_input(
                 ax.set_xlim(-1.12 * extent, 1.12 * extent)
             else:
                 ax.margins(x=0.12)
-            ax.axvline(0, color="#657483", linewidth=1, linestyle="--", zorder=2)
+            ax.axvline(0, color="#657483", linewidth=1.2, linestyle="--", zorder=2)
             for end in boundaries_by_col[0][1:-1]:
                 ax.axhline(end - 0.5, color="#A9B8CD", linewidth=1, zorder=1)
             ax.set_ylim(n_rows - 0.55, -0.55)
             ax.set_yticks(np.arange(n_rows))
             ax.tick_params(axis="y", left=False, labelleft=False)
-            ax.set_title(titles[metric], fontsize=11)
-            ax.set_xlabel(f"\u2190 Comparator better | {reference} better \u2192", fontsize=8)
+            ax.set_title(titles[metric], fontsize=12)
+            ax.set_xlabel(f"\u2190 Comparator better | {reference} better \u2192", fontsize=10)
             ax.grid(axis="y", color="#E9EDF2", linewidth=0.6)
             ax.grid(axis="x", color="#EEF1F5", linewidth=0.6)
             ax.set_axisbelow(True)
-            ax.tick_params(axis="x", labelsize=8)
+            ax.tick_params(axis="x", labelsize=12)
             for spine in ("top", "right"):
                 ax.spines[spine].set_visible(False)
 
@@ -1007,7 +1008,7 @@ def plot_forest_results_by_input(
                    for name, color in zip(comparison_names, colors)]
         legend_title = "Comparator" + ("; open markers: one pair, CI unavailable" if block["n_pairs"].eq(1).any() else "")
         fig.legend(handles=handles, loc="outside lower center", ncol=legend_columns,
-                   frameon=False, title=legend_title, fontsize=9, title_fontsize=9)
+                   frameon=False, title=legend_title, fontsize=13, title_fontsize=13)
         figure_key = (group_values[0] if len(split_cols) == 1 else group_values) if split_cols else "all"
         figures[figure_key] = fig
         if directory is not None:
