@@ -110,6 +110,7 @@ class Config:
     transfer_risk_scenario: tuple[str, ...] = (None, "target_only","compatible", "conflicting")
     
     # Real-data settings. Only the target train/test split varies by repetition.
+    real_repeats: int = 20  
     real_test_size: float = 0.3
     client_list: tuple[int, ...] = (3, 6, 10)
     real_world_dataset_list: tuple[str, ...] = ("SUPPORT",)
@@ -456,7 +457,7 @@ def run_real_experiments(config: Config) -> None:
         target = sites["site_0"]
         aux_sites = {name: data for name, data in sites.items() if name != "site_0"}
 
-        for repeat in range(config.repeats):
+        for repeat in range(config.real_repeats):
             seed = config.random_state + repeat * 1000
             X_train, X_test, y_train, y_test = train_test_split(
                 target["X"],

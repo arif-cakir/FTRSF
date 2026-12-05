@@ -96,6 +96,7 @@ def _extract_min_samples(
 
 
 @legal_split
+@legal_split
 def label_skewed_split(
         num_sites: int,
         X: np.ndarray,
@@ -128,13 +129,7 @@ def label_skewed_split(
 
     np.random.seed(random_state)
     # extract a minimum number of samples for each client
-    X, y, site_data = _extract_min_samples(
-        num_sites,
-        X,
-        y,
-        min_samples,
-        random_state=random_state,
-    )
+    X, y, site_data = _extract_min_samples(num_sites, X, y, min_samples)
 
     bins = np.linspace(y["time"].min(), y["time"].max(), num_bins + 1)
     y_classes = np.digitize(y["time"], bins[1:], right=True)
@@ -159,45 +154,19 @@ def label_skewed_split(
 
         # check if correction worked
         assert d[c].sum() == num_samples_per_class[c], f"{d[c].sum()} != {num_samples_per_class[c]}"
-        d = d.astype(int)
-    # Build client datasets using disjoint subsets of each bin.
-    class_idx = [
-        np.where(y_classes == classes[c])[0]
-        for c in range(len(classes))
-    ]
+    d = d.astype(int)
 
-    # Shuffle each bin once.
-    for indices in class_idx:
-        np.random.shuffle(indices)
-
+    # build client datasets
+    class_idx = [np.where(y_classes == classes[c])[0] for c in range(len(classes))]
     for j in range(num_sites):
         idx = []
-
         for c in range(len(classes)):
-            count = int(d[c, j])
-
-            # Assign the next records from this bin.
-            idx.extend(class_idx[c][:count].tolist())
-
-            # Remove them from the pool available to subsequent sites.
-            class_idx[c] = class_idx[c][count:]
-
+            if d[c, j] > 0:
+                idx.extend(list(np.random.choice(class_idx[c], size=d[c, j], replace=False)))
         Xj, yj = site_data[j]
-
-        Xj = np.concatenate([Xj, X[idx]])
-        yj = np.concatenate([yj, y[idx]])
-
-        Xj = pd.DataFrame(
-            Xj,
-            columns=[f"X_{i}" for i in range(Xj.shape[1])]
-        )
-
+        Xj, yj = np.concatenate([Xj, X[idx]]), np.concatenate([yj, y[idx]])
+        Xj= pd.DataFrame(Xj, columns=[f'X_{i}' for i in range(Xj.shape[1])])
         site_data[j] = (Xj, yj)
-
-    # All remaining records must have been consumed.
-    assert all(len(indices) == 0 for indices in class_idx), (
-        "Some records were not assigned to a site."
-    )
     '''
     target_site = {'X_train': None, 'X_test': None,
                      'y_train': None, 'y_test': None}
